@@ -1,0 +1,17 @@
+{
+  "id": "HauntedCurses",
+  "name": "Haunted Curses",
+  "author": "Thomas Anderson",
+  "description": "Adds difficulty. At the start of every act you gain a Haunted curse. While it's in your hand, its ghost joins the fight. Kill the ghost to break the curse.",
+  "version": "v0.1.0",
+  "min_game_version": "0.115.0",
+  "has_pck": true,
+  "has_dll": true,
+  "dependencies": [
+    {
+      "id": "BaseLib",
+      "min_version": "3.4.10"
+    }
+  ],
+  "affects_gameplay": true
+}
